@@ -1,0 +1,49 @@
+.container {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.notif {
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  border-radius: var(--r12);
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--shadow);
+  animation: notifIn 0.25s ease;
+  pointer-events: all;
+  cursor: pointer;
+  max-width: 320px;
+}
+
+.icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.success { border-color: var(--green); }
+.success .icon { background: var(--green-bg); color: var(--green); }
+
+.error { border-color: var(--red); }
+.error .icon { background: var(--red-bg); color: var(--red); }
+
+.warning { border-color: var(--amber); }
+.warning .icon { background: var(--amber-bg); color: var(--amber); }

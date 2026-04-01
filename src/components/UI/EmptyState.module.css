@@ -1,0 +1,25 @@
+.wrap {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--text3);
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  opacity: 0.2;
+  margin-bottom: 14px;
+}
+
+.msg {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text2);
+  margin-bottom: 6px;
+  font-family: var(--font-head);
+}
+
+.hint {
+  font-size: 13px;
+  color: var(--text3);
+}

@@ -1,0 +1,120 @@
+.sidebar {
+  width: 230px;
+  min-width: 230px;
+  background: var(--bg2);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.logo {
+  padding: 22px 18px 16px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.logoText {
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.5px;
+}
+
+.logoDot { color: var(--accent); }
+
+.logoSub {
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: 3px;
+}
+
+.section {
+  padding: 12px 18px 4px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text3);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px;
+  margin: 1px 8px;
+  border-radius: var(--r8);
+  cursor: pointer;
+  color: var(--text2);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s;
+  user-select: none;
+  background: transparent;
+  border: none;
+  width: calc(100% - 16px);
+  text-align: left;
+}
+
+.navItem:hover {
+  background: var(--surface3);
+  color: var(--text);
+}
+
+.navItem.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.badge {
+  margin-left: auto;
+  background: var(--accent);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 10px;
+  min-width: 18px;
+  text-align: center;
+}
+
+.navItem.active .badge {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.badgeDanger {
+  background: var(--red) !important;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.themeToggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: var(--r8);
+  cursor: pointer;
+  color: var(--text2);
+  font-size: 13px;
+  background: var(--surface3);
+  border: 1px solid var(--border);
+  width: 100%;
+  transition: all 0.15s;
+  font-family: var(--font-body);
+}
+
+.themeToggle:hover {
+  color: var(--text);
+  border-color: var(--border2);
+}

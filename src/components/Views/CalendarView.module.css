@@ -1,0 +1,126 @@
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.title {
+  font-family: var(--font-head);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.5px;
+}
+
+.sub { font-size: 13px; color: var(--text3); margin-top: 3px; }
+
+.navBtns { display: flex; gap: 8px; align-items: center; }
+
+.navBtn {
+  padding: 7px 14px;
+  border-radius: var(--r8);
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--text2);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: all 0.15s;
+}
+.navBtn:hover { background: var(--surface3); color: var(--text); border-color: var(--border2); }
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+  margin-bottom: 4px;
+}
+
+.weekday {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text3);
+  padding: 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+
+.cell {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r8);
+  padding: 7px;
+  min-height: 92px;
+  transition: border 0.15s;
+}
+
+.cell:hover { border-color: var(--border2); }
+
+.otherMonth { opacity: 0.35; }
+
+.today { border-color: var(--accent); border-width: 2px; }
+
+.dayNum {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text2);
+  margin-bottom: 5px;
+  line-height: 1;
+}
+
+.todayNum { color: var(--accent); font-weight: 800; font-size: 13px; }
+
+.event {
+  border-radius: 4px;
+  padding: 2px 5px;
+  margin-bottom: 2px;
+  font-size: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  font-weight: 500;
+  transition: opacity 0.15s;
+}
+.event:hover { opacity: 0.8; }
+
+.evOpen { background: var(--accent); color: #fff; }
+.evDone { background: var(--green); color: #fff; }
+.evOver { background: var(--red); color: #fff; }
+
+.more {
+  font-size: 9px;
+  color: var(--text3);
+  padding-left: 2px;
+  margin-top: 2px;
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  justify-content: flex-end;
+}
+
+.legendItem {
+  font-size: 11px;
+  color: var(--text3);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend .evOpen { background: none; color: var(--accent); }
+.legend .evDone { background: none; color: var(--green); }
+.legend .evOver { background: none; color: var(--red); }

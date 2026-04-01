@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ─── DESIGN TOKENS ─── */
+:root {
+  --bg: #0e0e11;
+  --bg2: #16161a;
+  --bg3: #1e1e24;
+  --bg4: #26262e;
+  --surface: #1e1e24;
+  --surface2: #26262e;
+  --surface3: #2e2e38;
+  --border: #2e2e38;
+  --border2: #3a3a46;
+  --text: #ffffff;
+  --text2: #a1a1aa;
+  --text3: #71717a;
+  --accent: #7c6ef7;
+  --accent2: #5a4dd6;
+  --accent-light: #a89ef9;
+  --green: #3dd68c;
+  --green-bg: #0d2a1e;
+  --amber: #f5a623;
+  --amber-bg: #2a1a05;
+  --red: #f55050;
+  --red-bg: #2a0d0d;
+  --blue: #4a9eff;
+  --blue-bg: #0a1a2e;
+  --purple: #b06ef7;
+  --purple-bg: #1a0d2a;
+  --r4: 4px;
+  --r8: 8px;
+  --r12: 12px;
+  --r16: 16px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+:root.light {
+  --bg: #f4f3f0;
+  --bg2: #eeede9;
+  --bg3: #e8e7e2;
+  --bg4: #dddcd6;
+  --surface: #ffffff;
+  --surface2: #f8f7f4;
+  --surface3: #f0efe9;
+  --border: #e0dfd8;
+  --border2: #d0cfc6;
+  --text: #09090b;
+  --text2: #52525b;
+  --text3: #a1a1aa;
+  --accent: #6357e8;
+  --accent2: #4a3dd6;
+  --accent-light: #7c70f0;
+  --green: #1a8a56;
+  --green-bg: #e8f7ef;
+  --amber: #c47a10;
+  --amber-bg: #fef3e0;
+  --red: #d93232;
+  --red-bg: #feeaea;
+  --blue: #2a7ad6;
+  --blue-bg: #e8f2ff;
+  --purple: #8a3dd6;
+  --purple-bg: #f5eaff;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* ─── RESET ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, textarea, button { font-family: var(--font-body); }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text3); }
+
+/* ─── ANIMATIONS ─── */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes notifIn {
+  from { opacity: 0; transform: translateX(110%); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes notifOut {
+  to { opacity: 0; transform: translateX(110%); }
+}
+@keyframes barFill {
+  from { width: 0 !important; }
+}

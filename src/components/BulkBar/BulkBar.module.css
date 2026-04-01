@@ -1,0 +1,44 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--accent);
+  border-radius: var(--r12);
+  margin-bottom: 14px;
+  animation: slideDown 0.2s ease;
+}
+
+.count {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  margin-right: 4px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: var(--r8);
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  transition: all 0.15s;
+  font-family: var(--font-body);
+}
+
+.btn:hover { background: rgba(255, 255, 255, 0.3); }
+
+.btnDanger { background: rgba(245, 80, 80, 0.3); }
+.btnDanger:hover { background: rgba(245, 80, 80, 0.5); }
+
+.btnDeselect {
+  margin-left: auto;
+  opacity: 0.7;
+}
+.btnDeselect:hover { opacity: 1; }
